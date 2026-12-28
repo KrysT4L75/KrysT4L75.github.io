@@ -1,15 +1,151 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fangyi Zhao</title>
-<meta name="robots" content="noindex,noarchive">
-<link rel="icon" href="favicon.svg">
-<style>
-@font-face{font-family:Newsreader;src:url("fonts/newsreader-latin.woff2")}@font-face{font-family:Newsreader;font-style:italic;src:url("fonts/newsreader-latin-italic.woff2")}
-body{background:#f6f4ee;color:#24221f;margin:0;min-height:100svh;display:grid;place-items:center}h1{font:400 min(15vw,130px)/1 Newsreader,serif;letter-spacing:-.045em;margin:0 0 26px}nav{display:flex;justify-content:center;gap:40px;font:16px Arial,sans-serif}a{color:#8f3022;text-underline-offset:.3em}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fangyi Zhao</title>
+  <meta name="description" content="Fangyi Zhao’s papers and open-source projects.">
+  <meta name="robots" content="noindex, noarchive">
+  <meta name="theme-color" content="#0d211e">
+  <meta property="og:title" content="Fangyi Zhao">
+  <meta property="og:description" content="Papers and open-source projects.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://kryst4l75.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/newsreader-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="folio.css">
+  <script defer src="knot.js"></script>
 </head>
-<body><main><h1>Fangyi <i>Zhao</i></h1><nav id="contact"><a href="mailto:kryst4l@alumni.sjtu.edu.cn">Email</a><a href="https://github.com/KrysT4L75">GitHub</a></nav></main></body>
+<body id="about">
+  <a class="skip" href="#publications">Skip to papers</a>
+  <div class="stage">
+    <header class="wrap">
+      <a class="monogram" href="#about" aria-label="Fangyi Zhao">F<i>Z</i></a>
+      <nav aria-label="Main">
+        <a href="#publications">Papers</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="cover wrap">
+      <div class="intro">
+        <h1>Fangyi <i>Zhao</i></h1>
+        <p>I work on machine learning for medicine and biology. I also build AI agents and contribute to open source.</p>
+        <div class="links">
+          <a class="external" href="mailto:kryst4l@alumni.sjtu.edu.cn">Email</a>
+          <a class="external" href="https://github.com/KrysT4L75">GitHub</a>
+        </div>
+      </div>
+      <figure hidden>
+        <canvas id="knot" tabindex="0" aria-label="Trefoil knot. Drag or use the arrow keys to turn it. Home resets the view."></canvas>
+        <figcaption>
+          <button type="button" title="Turn the knot" aria-label="Turn the knot">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M3.5 4v6h6M4 10a8.2 8.2 0 1 1 .4 5"/>
+            </svg>
+          </button>
+          <span>Drag to rotate</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <main>
+    <section class="folio" id="publications" aria-labelledby="papers-heading">
+      <div class="paper">
+        <div class="section-head">
+          <h2 id="papers-heading">Papers</h2>
+          <div class="switch" role="group" aria-label="Paper layout" hidden>
+            <button aria-pressed="true" type="button" data-view="detail">Detailed</button>
+            <button aria-pressed="false" type="button" data-view="compact">Compact</button>
+          </div>
+        </div>
+
+        <article>
+          <div class="imprint">
+            <p>Bioengineering</p>
+            <span>2026</span>
+          </div>
+          <div class="entry">
+            <h3><a href="https://doi.org/10.3390/bioengineering13121478">Mutation-Driven Drug Resistance Prediction via Pathogenicity-Guided Cascaded Multi-Task Learning</a></h3>
+            <div class="links">
+              <a class="external" href="https://doi.org/10.3390/bioengineering13121478">Paper</a>
+              <a class="external" href="https://github.com/RoarBoil/LuminRX">Code</a>
+              <a href="citations/luminrx.bib" download>BibTeX ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <div class="imprint">
+            <p>Briefings in Bioinformatics</p>
+            <span>2026</span>
+          </div>
+          <div class="entry">
+            <h3><a href="https://doi.org/10.1093/bib/bbag352">Bridging local–global transmembrane protein contexts with contrastive pretraining for alignment-free pathogenicity prediction</a></h3>
+            <div class="links">
+              <a class="external" href="https://doi.org/10.1093/bib/bbag352">Paper</a>
+              <a class="external" href="https://github.com/RoarBoil/Memo-Patho">Code</a>
+              <a href="citations/memo-patho.bib" download>BibTeX ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <div class="imprint">
+            <p>medRxiv</p>
+            <span>Preprint · 2026</span>
+          </div>
+          <div class="entry">
+            <h3><a href="https://www.medrxiv.org/content/10.64898/2026.07.20.26358487v2">Multi-Omics Modeling Reveals Peripheral Signatures of Non-Suicidal Self-Injury in Adolescents</a></h3>
+            <div class="links">
+              <a class="external" href="https://www.medrxiv.org/content/10.64898/2026.07.20.26358487v2">Preprint</a>
+              <a class="external" href="https://github.com/KrysT4L75/NSSI-Model">Model code</a>
+              <a href="citations/nssi.bib" download>BibTeX ↓</a>
+            </div>
+          </div>
+        </article>
+
+        <article>
+          <div class="imprint">
+            <p>Manuscript</p>
+            <span>Submitted · 2026</span>
+          </div>
+          <div class="entry">
+            <h3>Interpretable Adverse Drug Reaction Prediction via Demographically Modulated Medication-Sequence Transformers</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects wrap" id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div>
+        <article>
+          <h3><a class="external" href="https://github.com/KrysT4L75/EverwellAgent">Everwell</a></h3>
+          <p>A local assistant for tracking blood pressure and preparing questions for a checkup.</p>
+        </article>
+        <article>
+          <h3><a class="external" href="https://github.com/KrysT4L75/MindFlow">MindFlow</a></h3>
+          <p>A place for students to talk through a stressful day and find support on campus.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Say hello.</h2>
+        <p>I’m always happy to chat, whatever the topic.</p>
+      </div>
+      <div class="links">
+        <a class="external" href="mailto:kryst4l@alumni.sjtu.edu.cn">Email</a>
+        <a class="external" href="https://github.com/KrysT4L75">GitHub</a>
+        <a href="#about">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>
