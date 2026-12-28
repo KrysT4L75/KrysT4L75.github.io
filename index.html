@@ -1,144 +1,15 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fangyi Zhao · 赵方一</title>
-  <meta name="description" content="MSc student in AI at CUHK and research assistant at the BMI Lab, SJTU. Research, papers and open-source projects.">
-  <meta name="theme-color" content="#faf9f5">
-  <meta property="og:title" content="Fangyi Zhao · 赵方一">
-  <meta property="og:description" content="MSc student in AI at CUHK and research assistant at the BMI Lab, SJTU. Research, papers and open-source projects.">
-  <meta property="og:type" content="website">
-  <link rel="canonical" href="https://kryst4l75.github.io/">
-  <link rel="alternate" hreflang="en" href="https://kryst4l75.github.io/">
-  <link rel="alternate" hreflang="zh-Hans" href="https://kryst4l75.github.io/zh.html">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/newsreader-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="script.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fangyi Zhao</title>
+<meta name="robots" content="noindex,noarchive">
+<link rel="icon" href="favicon.svg">
+<style>
+@font-face{font-family:Newsreader;src:url("fonts/newsreader-latin.woff2")}@font-face{font-family:Newsreader;font-style:italic;src:url("fonts/newsreader-latin-italic.woff2")}
+body{background:#f6f4ee;color:#24221f;margin:0;min-height:100svh;display:grid;place-items:center}h1{font:400 min(15vw,130px)/1 Newsreader,serif;letter-spacing:-.045em;margin:0 0 26px}nav{display:flex;justify-content:center;gap:40px;font:16px Arial,sans-serif}a{color:#8f3022;text-underline-offset:.3em}
+</style>
 </head>
-<body id="about">
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead">
-    <a class="signature" lang="zh-Hans" href="#about" aria-label="Fangyi Zhao, home">赵方一</a>
-    <nav aria-label="Main">
-      <a href="#research">Research</a>
-      <a href="#publications">Papers</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="language" lang="zh-Hans" hreflang="zh-Hans" href="zh.html">中文</a>
-  </header>
-
-  <main id="main">
-    <div class="profile">
-      <div class="intro">
-        <h1 lang="en">Fangyi <i>Zhao</i></h1>
-        <p>I work on machine learning for medicine and biology. I also like building AI agents and contributing to open source.</p>
-        <div class="links">
-          <a href="mailto:kryst4l@alumni.sjtu.edu.cn">kryst4l@alumni.sjtu.edu.cn</a>
-          <a href="https://github.com/KrysT4L75">GitHub<span class="arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <section id="education" aria-label="Affiliations and education">
-        <div>
-          <h2>The Chinese University of Hong Kong</h2>
-          <p>MSc in Artificial Intelligence <span class="years">2026 – present</span></p>
-        </div>
-        <div>
-          <h2><a href="https://bmi.sjtu.edu.cn/">BMI Lab, Shanghai Jiao Tong University<span class="arrow" aria-hidden="true">↗</span></a></h2>
-          <p>Research Assistant</p>
-        </div>
-        <div>
-          <h2>Shanghai Jiao Tong University</h2>
-          <p>BEng in Biomedical Engineering <span class="years">2022 – 2026</span></p>
-        </div>
-      </section>
-    </div>
-
-    <section id="research" class="chapter">
-      <h2>Research</h2>
-      <div>
-        <article>
-          <h3>Clinical prediction</h3>
-          <p>I’ve worked on predicting pain after surgery from electronic health records. We’re now testing whether AI agents can identify useful features in these records and how well those features hold up across clinical settings.</p>
-        </article>
-        <article>
-          <h3>Adolescent mental health</h3>
-          <p>I used blood tests and multi-omics data to build models for identifying non-suicidal self-injury (NSSI) in adolescents. We’ve submitted our manuscript.</p>
-          <p class="links"><a href="https://github.com/KrysT4L75/NSSI-Model">Prediction and evaluation code<span class="arrow" aria-hidden="true">↗</span></a></p>
-        </article>
-      </div>
-    </section>
-
-    <section id="publications" class="chapter">
-      <h2>Papers</h2>
-      <div>
-        <article>
-          <p class="venue" lang="en">Briefings in Bioinformatics <span>27 (4), 2026</span></p>
-          <h3 lang="en"><a href="https://doi.org/10.1093/bib/bbag352">Bridging local–global transmembrane protein contexts with contrastive pretraining for alignment-free pathogenicity prediction</a></h3>
-          <p class="authors" lang="en">Yihang Bao<sup>*</sup>, Zhe Liu<sup>*</sup>, <strong>Fangyi Zhao<sup>*</sup></strong>, Wenhao Li, Hui Jin &amp; Guan Ning Lin</p>
-          <p class="note">* Equal contribution</p>
-          <p>I helped benchmark Memo-Patho, a model that predicts whether a change in a transmembrane protein is likely to cause disease.</p>
-          <div class="links">
-            <a href="https://doi.org/10.1093/bib/bbag352">Paper<span class="arrow" aria-hidden="true">↗</span></a>
-            <a href="https://github.com/RoarBoil/Memo-Patho">Code<span class="arrow" aria-hidden="true">↗</span></a>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/42398071/">PubMed<span class="arrow" aria-hidden="true">↗</span></a>
-            <details>
-              <summary>BibTeX</summary>
-              <div class="citation">
-                <pre id="bibtex" lang="en">@article{bao2026memopatho,
-  title = {Bridging local--global transmembrane protein contexts with contrastive pretraining for alignment-free pathogenicity prediction},
-  author = {Bao, Yihang and Liu, Zhe and Zhao, Fangyi and Li, Wenhao and Jin, Hui and Lin, Guan Ning},
-  journal = {Briefings in Bioinformatics},
-  volume = {27},
-  number = {4},
-  pages = {bbag352},
-  year = {2026},
-  doi = {10.1093/bib/bbag352}
-}</pre>
-                <button id="copy-citation" hidden>Copy citation</button>
-                <span role="status" id="copy-status"></span>
-              </div>
-            </details>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="projects" class="chapter">
-      <h2>Projects</h2>
-      <div>
-        <article>
-          <h3><a href="https://github.com/KrysT4L75/EverwellAgent">Everwell<span class="arrow" aria-hidden="true">↗</span></a></h3>
-          <p>Everwell runs locally and helps people track blood pressure and prepare questions for a checkup. I’m working on giving people control over what it remembers about their routines.</p>
-        </article>
-        <article>
-          <h3><a href="https://github.com/KrysT4L75/MindFlow">MindFlow<span class="arrow" aria-hidden="true">↗</span></a></h3>
-          <p>A chat tool for students who want to talk through a stressful day or find out where to get support on campus.</p>
-        </article>
-        <article>
-          <h3>Open source</h3>
-          <p>I contributed a fix to <a href="https://github.com/i2mint/stream2py/pull/51">stream2py</a> so readers can finish when a data stream ends. I’ve also proposed a change to how <a href="https://github.com/sunlabuiuc/PyHealth/pull/2054">PyHealth</a> defines the timing of clinical predictions.</p>
-          <p class="links"><a href="https://github.com/KrysT4L75#open-source-contributions">Other contributions<span class="arrow" aria-hidden="true">↗</span></a></p>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="chapter">
-      <h2>Contact</h2>
-      <div>
-        <p>I’m happy to chat about anything. Feel free to say hello.</p>
-        <a class="address" href="mailto:kryst4l@alumni.sjtu.edu.cn">kryst4l@alumni.sjtu.edu.cn</a>
-        <p class="links"><a href="https://github.com/KrysT4L75">GitHub · KrysT4L75<span class="arrow" aria-hidden="true">↗</span></a></p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <span>© 2026 Fangyi Zhao</span>
-    <a href="#about">Back to top ↑</a>
-  </footer>
-</body>
+<body><main><h1>Fangyi <i>Zhao</i></h1><nav id="contact"><a href="mailto:kryst4l@alumni.sjtu.edu.cn">Email</a><a href="https://github.com/KrysT4L75">GitHub</a></nav></main></body>
 </html>
