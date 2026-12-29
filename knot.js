@@ -1,14 +1,3 @@
-const switcher = document.querySelector('.switch');
-switcher.hidden = false;
-for (const button of switcher.querySelectorAll('button')) {
-  button.addEventListener('click', () => {
-    for (const choice of switcher.querySelectorAll('button')) {
-      choice.setAttribute('aria-pressed', choice === button);
-    }
-    document.querySelector('.paper').classList.toggle('compact', button.dataset.view === 'compact');
-  });
-}
-
 // Orthographic view of circular sections along a trefoil curve.
 (() => {
   const canvas = document.querySelector('#knot');
@@ -111,27 +100,11 @@ for (const button of switcher.querySelectorAll('button')) {
   }
 
   new ResizeObserver(resize).observe(canvas);
-  const turnButton = figure.querySelector('button');
-  const hint = figure.querySelector('figcaption span');
-  let turned = false;
-  function setTurned(next) {
-    if (turned === next) return;
-    turned = next;
-    hint.textContent = turned ? 'Reset view' : 'Drag to rotate';
-    turnButton.title = turned ? 'Reset the knot' : 'Turn the knot';
-    turnButton.setAttribute('aria-label', turnButton.title);
-  }
   function reset() {
     ({ yaw, pitch } = home);
-    setTurned(false);
     update();
   }
-  turnButton.addEventListener('click', () => {
-    if (turned) return reset();
-    yaw += .84;
-    setTurned(true);
-    update();
-  });
+  canvas.addEventListener('dblclick', reset);
   canvas.addEventListener('pointerdown', e => {
     if (!e.isPrimary || e.button !== 0) return;
     canvas.setPointerCapture(e.pointerId);
@@ -139,7 +112,6 @@ for (const button of switcher.querySelectorAll('button')) {
   });
   canvas.addEventListener('pointermove', e => {
     if (!drag || !canvas.hasPointerCapture(e.pointerId)) return;
-    setTurned(true);
     yaw = drag.yaw + 4 * (e.clientX - drag.x) / canvas.clientWidth;
     pitch = drag.pitch + 4 * (e.clientY - drag.y) / canvas.clientHeight;
     update();
@@ -155,7 +127,6 @@ for (const button of switcher.querySelectorAll('button')) {
       default: return;
     }
     e.preventDefault();
-    setTurned(true);
     update();
   });
 })();
